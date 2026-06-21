@@ -36,10 +36,8 @@ pip install numpy matplotlib numba
 python ionSimulation_Basic.py
 ```
 
-A standalone Windows executable is also available under Releases — no Python
-installation required.
 
 ## Background
 
-Developed alongside a master's thesis on the preparation and electrochemical
+Developed alongside a bachelor's thesis on the preparation and electrochemical
 characterization of PEO/LiTFSI electrolytes for symmetric lithium cells.
