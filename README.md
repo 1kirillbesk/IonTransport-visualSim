@@ -1,5 +1,3 @@
-# IonTransport-visualSim
-
 # Ion Transport Visualization
 
 An interactive 2D visualization tool illustrating how salt concentration
